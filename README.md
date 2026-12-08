@@ -4,11 +4,6 @@ Upload a PDF, ask questions, and get answers with page citations (RAG).
 
 **Stack:** React, Vite, FastAPI, ChromaDB, Sentence Transformers, Groq
 
-## My changes
-- Question and answer history, with a clear button
-- Copy answer button
-- Input clears after each question
-- Slow upload and chat work no longer blocks the server
 
 ## Run
 Needs Python 3.11 or 3.12, Node 22.12+, and a Groq API key (https://console.groq.com/keys).
@@ -32,7 +27,6 @@ Frontend (second terminal):
 Open http://localhost:5173
 
 ## Author
-Your Name
+Neha
+* GitHub: [https://github.com/Nehapreethigit](https://github.com/Nehapreethigit)
 
-## Credits
-Based on [ai-document-assistant](https://github.com/abiraloui/ai-document-assistant) by Abir Aloui (MIT License).
